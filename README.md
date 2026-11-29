@@ -13,6 +13,16 @@ Type Cmaj7, Am7, or I-V-vi-IV and explore playable fingerings sorted by position
 
 [Download Community Edition](https://hannes-software.com/fretboard-lab/download/) · [Product guide](https://hannes-software.com/fretboard-lab/) · [Help](https://hannes-software.com/fretboard-lab/help/) · [Report a bug](https://github.com/hannes-wan/fretboard-lab-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Hear & See It Live — Zero Subscription, 100% Offline
+
+**Compare playable guitar chord voicings and progression fingerings across standard and alternate tunings offline with PNG/PDF export.**
+
+[![Watch Interactive Audio A/B Demo](https://img.shields.io/badge/▶_Hear_Live_Audio_A%2FB-Watch_Walkthrough-2563eb?style=for-the-badge)](https://hannes-software.com/watch/fretboard-lab/?utm_source=github&utm_medium=readme&utm_campaign=fretboard-lab-hero) [![YouTube Short](https://img.shields.io/badge/YouTube-10s_Ear_Test-dc2626?style=for-the-badge&logo=youtube)](https://hannes-software.com/watch/fretboard-lab/)
+
+[![fretboard-lab desktop workbench](https://hannes-software.com/assets/fretboard-lab/screenshots/alternate-tuning-voicings-c2c67a6b5b.webp)](https://hannes-software.com/watch/fretboard-lab/?utm_source=github&utm_medium=readme&utm_campaign=fretboard-lab-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Fretboard Lab 0.2.0
 
 | Platform | Package | Use it when |
