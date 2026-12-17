@@ -231,13 +231,13 @@ Open **Compare fingerings**, alternate **Hear current fingerings** against **Hea
 
 <div id="downloads"></div>
 
-## Download Fretboard Lab 0.2.5
+## Download Fretboard Lab 0.2.6
 
 Fretboard Lab Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [fretboard-lab-0.2.5-linux-x64.AppImage](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.5/fretboard-lab-0.2.5-linux-x64.AppImage) · 20.6 MiB
-- **macOS universal** [fretboard-lab-0.2.5-macos-universal.dmg](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.5/fretboard-lab-0.2.5-macos-universal.dmg) · 22.9 MiB
-- **Windows x64** [fretboard-lab-0.2.5-windows-x64-setup.exe](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.5/fretboard-lab-0.2.5-windows-x64-setup.exe) · 16.5 MiB
+- **Linux x64 (AppImage)** [fretboard-lab-0.2.6-linux-x64.AppImage](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.6/fretboard-lab-0.2.6-linux-x64.AppImage) · 20.8 MiB
+- **macOS universal** [fretboard-lab-0.2.6-macos-universal.dmg](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.6/fretboard-lab-0.2.6-macos-universal.dmg) · 23.2 MiB
+- **Windows x64** [fretboard-lab-0.2.6-windows-x64-setup.exe](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.6/fretboard-lab-0.2.6-windows-x64-setup.exe) · 16.6 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/fretboard-lab/download/)
 

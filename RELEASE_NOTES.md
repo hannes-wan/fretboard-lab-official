@@ -1,8 +1,8 @@
 **Fretboard Lab Community Edition is free to download and use.**
 
-Architecture and stability update for Fretboard Lab guitar chord voicings, alternate tunings, and offline exports.
+Account transport reliability upgrade across mobile and desktop plus zero-warning build hardening for Fretboard Lab offline guitar chord voicing, fretboard tuning, and Roman numeral SVG diagram workflows.
 
-- Hardened chord voicing search, Roman numeral progression playback, and fretboard playability rendering with NaN-safe layout math and clean viewport clipping.
-- Upgraded project saving and SVG chord diagram, printable HTML, MIDI, and WAV exports to bounded atomic regular-file IO across Windows, macOS, and Linux.
+- Upgraded license-client-core with shared HTTP/2 connection pooling, Android system-proxy detection, and four-stage IPv4/origin failover with strict WebPKI TLS verification while keeping local chord playability, fretboard tuning inspection, and SVG voicing exports strictly offline.
+- Cleaned up host dialog state typing in player-kit for zero compiler warnings across all desktop and mobile release targets.
 
 For features and platform downloads, see the official [Fretboard Lab product page](https://hannes-software.com/fretboard-lab/).
