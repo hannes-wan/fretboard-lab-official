@@ -1,8 +1,8 @@
 **Fretboard Lab Community Edition is free to download and use.**
 
-Fretboard Lab 0.2.0 rebuilds the fretboard workspace for chord choice, personal fingerings and progression playback.
+Pick exact notes faster across wide lower frets while auditioning guitar chord voicings and alternate tuning shapes from your keyboard.
 
-- Choose chord root, color and bass with fixed controls, including chords outside the key. Standard menus and separate Settings and Activation dialogs keep the workspace clear.
-- Explore degrees, richer chord colors and open strings that follow tuning and capo. Duplicate generated fingerings keep the valid variant with the most sounding strings; personal fingerings support finger, thumb and partial-barre annotations.
-- Improved guitar audition supports per-string attacks, holds and stops. One bottom transport selects strum, arpeggio or together and plays the current chord, a harmony candidate, a chosen step or the progression.
-- Projects in formats 1 and 2 open without rewriting the original; saving uses format 3. Installer availability is confirmed separately after verification for each platform.
+- Clicking near either edge of a wide fret on the guitar fretboard now selects that exact note cleanly, making playability checks and custom voicing edits faster across standard and DADGAD tunings.
+- Plucking a single string from your computer keyboard now auditions just that string instead of launching the whole roman numeral chord progression exercise.
+
+For features and platform downloads, see the official [Fretboard Lab product page](https://hannes-software.com/fretboard-lab/).
