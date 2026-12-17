@@ -1,8 +1,8 @@
 **Fretboard Lab Community Edition is free to download and use.**
 
-Pick exact notes faster across wide lower frets while auditioning guitar chord voicings and alternate tuning shapes from your keyboard.
+Architecture and stability update for Fretboard Lab guitar chord voicings, alternate tunings, and offline exports.
 
-- Clicking near either edge of a wide fret on the guitar fretboard now selects that exact note cleanly, making playability checks and custom voicing edits faster across standard and DADGAD tunings.
-- Plucking a single string from your computer keyboard now auditions just that string instead of launching the whole roman numeral chord progression exercise.
+- Hardened chord voicing search, Roman numeral progression playback, and fretboard playability rendering with NaN-safe layout math and clean viewport clipping.
+- Upgraded project saving and SVG chord diagram, printable HTML, MIDI, and WAV exports to bounded atomic regular-file IO across Windows, macOS, and Linux.
 
 For features and platform downloads, see the official [Fretboard Lab product page](https://hannes-software.com/fretboard-lab/).
