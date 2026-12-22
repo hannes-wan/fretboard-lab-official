@@ -1,8 +1,8 @@
 **Fretboard Lab Community Edition is free to download and use.**
 
-Account transport reliability upgrade across mobile and desktop plus zero-warning build hardening for Fretboard Lab offline guitar chord voicing, fretboard tuning, and Roman numeral SVG diagram workflows.
+Fretboard Lab 0.2.7: Full-height fretboard workspace, redesigned Harmony Explorer & lighter footprint.
 
-- Upgraded license-client-core with shared HTTP/2 connection pooling, Android system-proxy detection, and four-stage IPv4/origin failover with strict WebPKI TLS verification while keeping local chord playability, fretboard tuning inspection, and SVG voicing exports strictly offline.
-- Cleaned up host dialog state typing in player-kit for zero compiler warnings across all desktop and mobile release targets.
+- Removed the duplicate guitar body panel so the interactive fretboard claims the full vertical workspace for chord and voicing authoring while trimming desktop installer size.
+- Redesigned Harmony Explorer with elevated studio candidate cards, color-coded harmonic role pills, fret-stop strips, and voice-leading movement badges across chord progressions in dark and light themes.
 
 For features and platform downloads, see the official [Fretboard Lab product page](https://hannes-software.com/fretboard-lab/).
