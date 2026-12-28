@@ -13,6 +13,14 @@ Choose a tuning and a fret range. Hear how the same chord sounds in different po
 
 [Download Community Edition](https://hannes-software.com/fretboard-lab/download/) · [Watch demo](https://hannes-software.com/watch/fretboard-lab/) · [Product guide](https://hannes-software.com/fretboard-lab/) · [Help](https://hannes-software.com/fretboard-lab/help/) · [Report a bug](https://github.com/hannes-wan/fretboard-lab-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Find guitar chord shapes that fit your tuning
+
+[![Fretboard workbench](https://images.hannes-software.com/assets/fretboard-lab/screenshots/workbench-overview-0672ced889.webp)](https://hannes-software.com/watch/fretboard-lab/?utm_source=github&utm_medium=readme&utm_campaign=fretboard-lab-hero)
+
+[Watch the walkthrough](https://hannes-software.com/watch/fretboard-lab/?utm_source=github&utm_medium=readme&utm_campaign=fretboard-lab-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Fretboard Lab 0.2.8
 
 | Platform | Package | Use it when |
