@@ -7,27 +7,19 @@
 
 Free Community Edition guitar chord voicings and alternate-tuning chord builder for Windows, macOS, and Linux. Compare playable shapes in standard, Open D, and DADGAD.
 
-Choose a tuning and a fret range. Hear how the same chord sounds in different positions, then play your picks in order.
+Compare fingerings and hear chord changes free on desktop, even in DADGAD. Saving projects and exporting chord diagrams require Professional or Team for desktop.
 
 **Fretboard Lab Community Edition is free to download and use.** Compare chord shapes and play a progression for free.
 
 [Download Community Edition](https://hannes-software.com/fretboard-lab/download/) · [Watch demo](https://hannes-software.com/watch/fretboard-lab/) · [Product guide](https://hannes-software.com/fretboard-lab/) · [Help](https://hannes-software.com/fretboard-lab/help/) · [Report a bug](https://github.com/hannes-wan/fretboard-lab-official/issues/new?template=bug_report.yml)
 
-<!-- HANNES_STUDIO_HERO_START -->
-### Find guitar chord shapes that fit your tuning
-
-[![Fretboard workbench](https://images.hannes-software.com/assets/fretboard-lab/screenshots/workbench-overview-0672ced889.webp)](https://hannes-software.com/watch/fretboard-lab/?utm_source=github&utm_medium=readme&utm_campaign=fretboard-lab-hero)
-
-[Watch the walkthrough](https://hannes-software.com/watch/fretboard-lab/?utm_source=github&utm_medium=readme&utm_campaign=fretboard-lab-hero)
-<!-- HANNES_STUDIO_HERO_END -->
-
-## Download Fretboard Lab 0.2.8
+## Download Fretboard Lab 0.2.10
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [fretboard-lab-0.2.8-linux-x64.AppImage](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.8/fretboard-lab-0.2.8-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [fretboard-lab-0.2.8-macos-universal.dmg](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.8/fretboard-lab-0.2.8-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [fretboard-lab-0.2.8-windows-x64-setup.exe](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.8/fretboard-lab-0.2.8-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [fretboard-lab-0.2.10-linux-x64.AppImage](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.10/fretboard-lab-0.2.10-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [fretboard-lab-0.2.10-macos-universal.dmg](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.10/fretboard-lab-0.2.10-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [fretboard-lab-0.2.10-windows-x64-setup.exe](https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.10/fretboard-lab-0.2.10-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/fretboard-lab/download/).
 
@@ -93,19 +85,19 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Fretboard workbench
 
-![Fretboard workbench — Fretboard Lab](https://images.hannes-software.com/assets/fretboard-lab/screenshots/workbench-overview-f5ba138f8e.webp)
+![Fretboard workbench — Fretboard Lab](https://images.hannes-software.com/assets/fretboard-lab/screenshots/workbench-overview-1122710a78.webp)
 
 Compare Gmaj7 voicings in standard tuning and play the progression.
 
 ### Explore harmony in context
 
-![Explore harmony in context — Fretboard Lab](https://images.hannes-software.com/assets/fretboard-lab/screenshots/roman-progression-navigation-09036b6772.webp)
+![Explore harmony in context — Fretboard Lab](https://images.hannes-software.com/assets/fretboard-lab/screenshots/roman-progression-navigation-b83c41a74f.webp)
 
 Compare diatonic chords and voice movement, then insert a chord into the progression.
 
 ### DADGAD voicings
 
-![DADGAD voicings — Fretboard Lab](https://images.hannes-software.com/assets/fretboard-lab/screenshots/alternate-tuning-voicings-a44f911073.webp)
+![DADGAD voicings — Fretboard Lab](https://images.hannes-software.com/assets/fretboard-lab/screenshots/alternate-tuning-voicings-0ee7f9ca4a.webp)
 
 Compare Gmaj7 shapes and hear the progression in DADGAD tuning.
 
@@ -126,23 +118,37 @@ Fretboard Lab is a desktop workflow. Your working files stay on the machine unle
 > **Community scope:** Community Edition includes chord parsing, playable voicing search with open-string and no-barre filters, Roman numeral progression playback, capo support, and standard or alternate tunings (including DADGAD and Open D). Saving .fretboard projects and exporting SVG chord diagrams, printable HTML practice sheets, WAV audio, and MIDI notes are optional licensed workflows in Professional and Team.
 
 <details>
-<summary><strong>What can I type in the chord field?</strong></summary>
+<summary><strong>How do I hear the difference between Cmaj7 and Cmaj7/E?</strong></summary>
 
-Enter one chord at a time, like Am7 or Cmaj7/E. Pick a fingering and add it to the progression, then enter the next chord.
-
-</details>
-
-<details>
-<summary><strong>How do I find a shape without a barre?</strong></summary>
-
-Turn off barres in the voicing filters. If no shapes fit, widen the fret range or allow open strings.
+Type Cmaj7, choose a shape and add it to the progression. Enter Cmaj7/E for the next bar. The letter after the slash tells you which note goes in the bass. On a guitar in standard tuning, hold x 3 2 0 0 0 for Cmaj7. Let the low E ring for 0 3 2 0 0 0 in the second bar. Your fretting hand stays still, but the bass drops from C to E.
 
 </details>
 
 <details>
-<summary><strong>Can I use DADGAD with a capo?</strong></summary>
+<summary><strong>The chord sounds right, but I keep missing the change. How do I find an easier shape?</strong></summary>
 
-Yes. Select DADGAD and set the capo fret before choosing a shape. The diagram follows the tuning you selected.
+Put the difficult chord between its two neighbours in the progression. In the voicing filters, turn off barres and limit the reach. If the list is empty, widen the fret range or allow open strings. Try a pair of shapes that lets one finger stay put. Play the three chords in time. Check the change out of the middle chord too, especially if you have to mute a ringing bass string.
+
+</details>
+
+<details>
+<summary><strong>How do I play DADGAD guitar chords with a capo?</strong></summary>
+
+Choose DADGAD. With the capo off, strum all six open strings for Dsus4. Play 0 0 4 2 0 0 from the thickest string to the thinnest for D major. Listen for F♯ on the fourth string. Put the capo at fret 2 and set the same position in Fretboard Lab. Count the frets from the capo when you play that shape again. You’ll hear E major. If the singer calls for D, look up D again with the capo in place.
+
+</details>
+
+<details>
+<summary><strong>Which chord shape will keep my rhythm part clear of the other guitar’s melody?</strong></summary>
+
+Play the melody by itself and hold its longest note. On the rhythm guitar, pick just the highest note of each shape against it. If the two parts keep landing on the same pitch, try a lower voicing and mute the unused strings. Play the full chords once the upper part is easy to follow.
+
+</details>
+
+<details>
+<summary><strong>Why do the guitars start doubling each other halfway through the progression?</strong></summary>
+
+Check every change. Even if the guitars start in different registers, a new fingering can put them on the same note. In the Balcony example, the fifth fret of the B string carries E through Cmaj7, Am7, Dm9 and G13. Leave that E to the melody player and listen for a rhythm shape that ends below it.
 
 </details>
 
